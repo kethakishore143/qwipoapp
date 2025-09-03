@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/qwipoapp/static/css/main.55f356f6.css",
+    "main.js": "/qwipoapp/static/js/main.65424e78.js",
+    "static/js/453.d8d4f672.chunk.js": "/qwipoapp/static/js/453.d8d4f672.chunk.js",
+    "index.html": "/qwipoapp/index.html",
+    "main.55f356f6.css.map": "/qwipoapp/static/css/main.55f356f6.css.map",
+    "main.65424e78.js.map": "/qwipoapp/static/js/main.65424e78.js.map",
+    "453.d8d4f672.chunk.js.map": "/qwipoapp/static/js/453.d8d4f672.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.55f356f6.css",
+    "static/js/main.65424e78.js"
+  ]
+}
